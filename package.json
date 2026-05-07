@@ -1,0 +1,33 @@
+{
+  "name": "woocommerce-ai-processor",
+  "version": "2.0.0",
+  "description": "Processador de imagens para WooCommerce com IA Local (Qwen3-VL via Ollama)",
+  "type": "module",
+  "main": "processImages-local.js",
+  "scripts": {
+    "start": "node processImages-local.js",
+    "server": "node server.js",
+    "check-ollama": "curl http://localhost:11434/api/tags",
+    "install-model": "ollama pull qwen3-vl:8b"
+  },
+  "keywords": [
+    "woocommerce",
+    "ai",
+    "local-ai",
+    "ollama",
+    "qwen3-vl",
+    "image-processing",
+    "e-commerce"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.5",
+    "dotenv": "^16.3.1",
+    "express": "^5.2.1",
+    "fs-extra": "^11.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
